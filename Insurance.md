@@ -1,1 +1,1 @@
-We currently work with [Keith Tanner](keith.tanner@crcie.com). [add more info here]
+We currently work with [Keith Tanner](mailto:keith.tanner@crcie.com). [add more info here]
