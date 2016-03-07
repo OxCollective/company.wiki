@@ -1,0 +1,3 @@
+- The `#3-amigos` channel is for partner/admin talk
+- Every project should have its own channel on the Ox chat, and **must** be named `ox-[projectname]` or `internal-[projectname]`. Only Ox teams are allowed on these internal channels. These are for working discussions between the team.
+- Clients/external partners are welcome to have their own external channel, on their own slack.
