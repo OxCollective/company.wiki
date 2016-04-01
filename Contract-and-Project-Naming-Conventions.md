@@ -1,6 +1,6 @@
 # Why do this?
 
-It's easier to have a short, unique ID to identify our clients.
+It's easier to have a short, unique ID to identify our clients. If we name our contracts with a unique identifier, we can tie our projects directly to a contract.
 
 ## Naming Contracts
 
@@ -26,10 +26,9 @@ Example:
 
 ---
 
-## Client Codes
+## Client Codes and Project IDs
 
 The unique client codes should be on a protected Google Sheet.
-
 
 ## Contract Type Codes
 
