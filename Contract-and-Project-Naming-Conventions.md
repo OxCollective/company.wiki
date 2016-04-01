@@ -15,7 +15,7 @@ Example:
 
 ## Naming Projects
 
-## Project Name
+### Project Name
 
 	[Project ID] ([Contract Code])
 
