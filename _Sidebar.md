@@ -1,10 +1,20 @@
 # Company
 
 - [Company Information](https://github.com/OxCollective/company/wiki/Company-Information)
+- [How We Work](https://github.com/OxCollective/company/wiki/How-We-Work)
 
 # Projects
 
 - [Naming Contracts & Projects](https://github.com/OxCollective/company/wiki/Contract-and-Project-Naming-Conventions)
+
+# Services
+
+- [Email](https://github.com/OxCollective/company/wiki/Ox-Email)
+- [Slack](https://github.com/OxCollective/company/wiki/Slack)
+- [Social Media](https://github.com/OxCollective/company/wiki/Social-Media)
+- Banking
+- [Insurance](https://github.com/OxCollective/company/wiki/Insurance)
+- [Domains](https://github.com/OxCollective/company/wiki/Domain-Registration)
 
 # Money Talk
 
