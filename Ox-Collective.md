@@ -1,0 +1,1 @@
+[Getting Paid](https://github.com/OxCollective/company/wiki/Getting-Paid-by-Ox)
