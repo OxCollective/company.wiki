@@ -1,4 +1,4 @@
-# Ox Collective Bible
+# Ox Collective
 
 This wiki is a place to tie together all our important administrative docs and services, so we don't lose track of them. It also informs how to use them.
 
