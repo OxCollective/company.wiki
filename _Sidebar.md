@@ -1,4 +1,4 @@
-Money Talk
-[Client Billing](https://github.com/OxCollective/company/wiki/Client-Billing)
-[Getting Paid by Ox](https://github.com/OxCollective/company/wiki/Getting-Paid-by-Ox)
-[Fixed Costs](https://github.com/OxCollective/company/wiki/Fixed-Costs)
+**Money Talk**
+- [Client Billing](https://github.com/OxCollective/company/wiki/Client-Billing)
+- [Getting Paid by Ox](https://github.com/OxCollective/company/wiki/Getting-Paid-by-Ox)
+- [Fixed Costs](https://github.com/OxCollective/company/wiki/Fixed-Costs)
