@@ -6,4 +6,4 @@
 
     `[name], Invoice [number]`
 
-Example: `_Nando, Invoice 0032_`
+Example: `Nando, Invoice 0032`
