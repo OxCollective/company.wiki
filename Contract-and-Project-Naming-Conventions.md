@@ -28,7 +28,7 @@ Example:
 
 ## Client Codes and Project IDs
 
-The unique client codes should be on a protected Google Sheet.
+The unique client codes are on a protected [Google Sheet](https://docs.google.com/spreadsheets/d/1oY4yE2shVGAsfdlsSpvjIhr4MaMHj3nRfjvVHXrCR5k).
 
 ## Contract Type Codes
 
