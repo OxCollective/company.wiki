@@ -1,3 +1,11 @@
+## Pay Yourself ASAP
+
+Due to VAT, we should always try to get paid **immediately** once a client pays us. If Ox gets paid in one month and we get paid the next one, we'll have a gap and have to fund the VAT ourselves, which can be a burden when we have high payments.
+
+## Payment tracker
+
+This [google spreadsheet](#) [MUST CREATE THIS] keeps track of our internal payments. Please keep it up-to-date every time you pay yourself so we have a clean record of it.
+
 ## Our Billing Workflow
 1. Track your hours on the Ox Zoho account
 2. Invoice clients (through Ox Zoho), **including VAT & Leistungszeitraum** for Germany-based clients. Make sure you check off the timesheet hours.
@@ -10,3 +18,29 @@
     `[name], Invoice [number]`
 
 Example: `Nando, Invoice 0032`
+
+## Advance Payments
+
+When a client pays an advance upfront (say 25%), that money should be split equally between the members involved in the project, and then that amount should be discounted from the upcoming invoices.
+
+The exception to this would be if a member predicts very little involvement with the project, in which case they can just invoice the hours they used exactly. This can be agreed in the beginning of the project.
+
+
+## Foreign Currency Payments
+
+### Exchange rate = flexible internal rate
+
+Ox can invoice clients in their native currency. However, we always get paid in EUR, and that's subject to the exchange rate of the day.
+
+Our rate to the client in their currency should be fixed and agreed upon in the beginning. However, on our own invoices to ox, our rates will vary according to the exchange rate, so we don't charge Ox more than we were paid.
+
+To sum it up:
+- Charge the client an agreed *day rate* in their native currency
+- When invoicing Ox, convert that same *day rate* to EUR using the payment date's currency exchange rate (preferably use the *bank transfer*'s exact rate, usually identified in the transfer notes)
+- Include your hours/days in the invoice and that calculated rate (plus VAT)
+
+You can then choose then to leave the VAT amount in the Ox account, or just save it in your own bank and pay the VAT personally.
+
+### VAT
+
+VAT is a neutral tax so Ox will eventually get paid back for it. However, as foreign clients aren't charged VAT, we have to personally cover for that amount upon payment until we are paid back.
