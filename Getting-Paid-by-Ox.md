@@ -35,7 +35,7 @@ To simplify, the amount received should be split in half. No exchange rates (or 
 
 Ox can invoice clients in their native currency. However, we always get paid in EUR, and that's subject to the exchange rate of the day.
 
-Our rate to the client in their currency should be fixed and agreed upon in the beginning. However, on our own invoices to ox, our rates will vary according to the exchange rate, so we don't charge Ox more than we were paid.
+Our rate to the client in their currency should be fixed and agreed upon in the beginning. However, on our own invoices to ox, our rates will vary according to the [ECB exchange rate](https://www.ecb.europa.eu/stats/exchange/eurofxref/html/eurofxref-graph-usd.en.html) of the invoice date, so we don't charge Ox more than we were paid.
 
 To sum it up:
 - Charge the client an agreed *day rate* in their native currency
