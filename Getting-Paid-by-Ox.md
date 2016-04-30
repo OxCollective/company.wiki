@@ -25,7 +25,9 @@ When a client pays an advance upfront (say 25%), that money should be split equa
 
 The exception to this would be if a member predicts very little involvement with the project, in which case they can just invoice the hours they used exactly. This can be agreed in the beginning of the project.
 
-### Advance Payments
+On the following invoice, make sure to *include a line* subtracting the amount received in advance.
+
+### Foreign Currency Advances
 
 To simplify, the amount received should be split in half. No exchange rates (or day rates) should be needed.
 
