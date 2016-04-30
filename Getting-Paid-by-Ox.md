@@ -25,6 +25,10 @@ When a client pays an advance upfront (say 25%), that money should be split equa
 
 The exception to this would be if a member predicts very little involvement with the project, in which case they can just invoice the hours they used exactly. This can be agreed in the beginning of the project.
 
+### Advance Payments
+
+To simplify, the amount received should be split in half. No exchange rates (or day rates) should be needed.
+
 ## Foreign Currency Payments
 
 ### Exchange rate = flexible internal rate
@@ -39,10 +43,6 @@ To sum it up:
 - Include your hours/days in the invoice and that calculated rate (plus VAT)
 
 You can then choose then to leave the VAT amount in the Ox account, or just save it in your own bank and pay the VAT personally.
-
-#### Advance Payments
-
-To simplify, the amount received should be split in half. No exchange rates (or day rates) should be needed.
 
 ### VAT
 
