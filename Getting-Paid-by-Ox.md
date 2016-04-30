@@ -35,11 +35,11 @@ To simplify, the amount received should be split in half. No exchange rates (or 
 
 Ox can invoice clients in their native currency. However, we always get paid in EUR, and that's subject to the exchange rate of the day.
 
-Our rate to the client in their currency should be fixed and agreed upon in the beginning. However, on our own invoices to ox, our rates will vary according to the [ECB exchange rate](https://www.ecb.europa.eu/stats/exchange/eurofxref/html/eurofxref-graph-usd.en.html) of the invoice date, so we don't charge Ox more than we were paid.
+Our rate to the client in their currency should be fixed and agreed upon in the beginning. However, on our own invoices to ox, our rates will vary according to the exchange rate of the invoice date, so we don't charge Ox more than we were paid.
 
 To sum it up:
 - Charge the client an agreed *day rate* in their native currency
-- When invoicing Ox, convert that same *day rate* to EUR using the payment date's currency exchange rate (preferably use the *bank transfer*'s exact rate, usually identified in the transfer notes)
+- When invoicing Ox, convert that same *day rate* to EUR using the payment date's currency exchange rate (preferably use the *bank transfer*'s exact rate, usually identified in the transfer notes, otherwise use the [ECB exchange rate](https://www.ecb.europa.eu/stats/exchange/eurofxref/html/eurofxref-graph-usd.en.html))
 - Include your hours/days in the invoice and that calculated rate (plus VAT)
 
 You can then choose then to leave the VAT amount in the Ox account, or just save it in your own bank and pay the VAT personally.
