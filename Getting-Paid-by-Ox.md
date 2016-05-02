@@ -48,4 +48,25 @@ You can then choose then to leave the VAT amount in the Ox account, or just save
 
 ### VAT
 
-VAT is a neutral tax so Ox will eventually get paid back for it. However, as foreign clients aren't charged VAT, we have to personally cover for that amount upon payment until we are paid back.
+VAT is a neutral tax so Ox will eventually get paid back for it. However, as foreign clients aren't charged VAT, the procedure is as follows:
+- Invoice Ox as explained above (including VAT)
+- Only transfer to your personal account the amount **excluding VAT**
+
+### Example foreign client payment flow:
+
+1. Ox invoices client USD 1000
+	- Hourly rate: USD 100
+	- Hours: 10
+
+2. Client transfers to Ox USD 1000
+	- Transfer rate (EUR/USD): 1,­139500
+	- Total in EUR: 877.58 (rounded)
+
+3. Nando invoices Ox EUR 522.172
+	- Hourly rate: € 87.76 (rounded)
+	- Hours worked: 5
+	- Total invoiced: € 438.8 + 19% VAT = € 522.172
+	
+4. Nando transfers to his account EUR 438.8 (total invoiced, excluding VAT)
+
+5. Nando adds his VAT amount to the Google Doc for tracking, pays it back after accounting necessary
