@@ -3,6 +3,10 @@
 - [Company Information](https://github.com/OxCollective/company/wiki/Company-Information)
 - [How We Work](https://github.com/OxCollective/company/wiki/How-We-Work)
 
+# Clients
+
+- [Prospects](https://github.com/OxCollective/company/wiki/Prospects)
+
 # Projects
 
 - [Naming Contracts & Projects](https://github.com/OxCollective/company/wiki/Contract-and-Project-Naming-Conventions)
