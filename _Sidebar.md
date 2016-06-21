@@ -6,6 +6,7 @@
 # Clients
 
 - [Prospects](https://github.com/OxCollective/company/wiki/Prospects)
+- [The Ox Standard](https://github.com/OxCollective/company/wiki/The-Ox-Standard)
 
 # Projects
 
