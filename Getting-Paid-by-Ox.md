@@ -4,7 +4,7 @@ Due to VAT, we should always try to get paid **immediately** once a client pays 
 
 ## Payment tracker
 
-This [google spreadsheet](https://docs.google.com/a/oxcollective.com/spreadsheets/d/1XRMX5T4y2XABkDq0TIGlSptGMYrQCh9HWvK_qsVGlvM/edit?usp=sharing) keeps track of our internal payments. Please keep it up-to-date every time you pay yourself so we have a clean record of it.
+The [Ox Payments Sheet](https://docs.google.com/a/oxcollective.com/spreadsheets/d/1XRMX5T4y2XABkDq0TIGlSptGMYrQCh9HWvK_qsVGlvM/edit?usp=sharing) keeps track of our internal payments. Please keep it up-to-date every time you pay yourself so we have a clean record of it.
 
 ## Our Billing Workflow
 1. Track your hours on the Ox Zoho account
@@ -57,6 +57,7 @@ VAT is a neutral tax so Ox will get paid back for it. However, as foreign client
 Ox VAT advance
 ```
 - Now pay yourself for the *full invoice*
+- Add the VAT value to the [Ox Payments Sheet](https://docs.google.com/a/oxcollective.com/spreadsheets/d/1XRMX5T4y2XABkDq0TIGlSptGMYrQCh9HWvK_qsVGlvM/edit?usp=sharing). When we get paid back from the Finanzamt, you can transfer that amount back into your account (and mark it as PAID on the sheet).
 
 ### Example foreign client payment flow:
 
