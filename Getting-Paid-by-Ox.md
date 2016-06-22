@@ -58,8 +58,8 @@ Ox VAT advance
 ```
 - Now pay yourself for the *full invoice*
 
-#### Track Your VAT
-Make sure you add the VAT value to the [Ox Payments Sheet](https://docs.google.com/spreadsheets/d/1XRMX5T4y2XABkDq0TIGlSptGMYrQCh9HWvK_qsVGlvM/#gid=1814204327). When we get paid back from the Finanzamt, you can transfer that amount back into your account (and mark it as PAID on the sheet).
+#### Get Your VAT Back
+Make sure you add the VAT value to the [Ox Payments Sheet](https://docs.google.com/spreadsheets/d/1XRMX5T4y2XABkDq0TIGlSptGMYrQCh9HWvK_qsVGlvM/#gid=1814204327). Ox will get paid back for that VAT by the Finanzamt, so you can transfer that amount back into your account (make sure you mark it as PAID on the sheet!).
 
 ### Example foreign client payment flow:
 
