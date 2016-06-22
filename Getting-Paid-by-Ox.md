@@ -4,7 +4,7 @@ Due to VAT, we should always try to get paid **immediately** once a client pays 
 
 ## Payment tracker
 
-This [google spreadsheet](https://docs.google.com/a/oxcollective.com/spreadsheets/d/1PoZ4mQ4QUqhFUCvuOeValZc2yYwLMw2KHqHLXdQPoZY/edit?usp=sharing) keeps track of our internal payments. Please keep it up-to-date every time you pay yourself so we have a clean record of it.
+This [google spreadsheet](https://docs.google.com/a/oxcollective.com/spreadsheets/d/1XRMX5T4y2XABkDq0TIGlSptGMYrQCh9HWvK_qsVGlvM/edit?usp=sharing) keeps track of our internal payments. Please keep it up-to-date every time you pay yourself so we have a clean record of it.
 
 ## Our Billing Workflow
 1. Track your hours on the Ox Zoho account
