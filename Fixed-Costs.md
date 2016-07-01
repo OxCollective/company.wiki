@@ -6,7 +6,7 @@ The value is calculated in this [Google Sheet](https://docs.google.com/a/oxcolle
 
 ## Record
 
-After you make the transfer, please record it [here](https://docs.google.com/spreadsheets/d/1PoZ4mQ4QUqhFUCvuOeValZc2yYwLMw2KHqHLXdQPoZY/edit#gid=865314358)(same doc, different tab)
+After you make the transfer, please record it [here](https://docs.google.com/spreadsheets/d/1PoZ4mQ4QUqhFUCvuOeValZc2yYwLMw2KHqHLXdQPoZY/edit#gid=865314358) (same doc, different tab)
 
 ## Verwendungszweck
 
