@@ -84,3 +84,12 @@ Nando, Invoice 230
 ```
 
 5. Nando adds his VAT amount to the Google Doc for tracking
+
+6. (Finanzamt pays back VAT) Nando transfers € 83.372 back to his account, with the note:
+
+```
+Nando, Invoice 230
+(Ox VAT advance recoup)
+```
+
+7. Nando marks Google doc as recouped (dropdown yes)
