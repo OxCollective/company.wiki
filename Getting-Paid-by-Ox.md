@@ -89,7 +89,7 @@ Nando, Invoice 230
 
 ```
 Nando, Invoice 230
-(Ox VAT advance recoup)
+(Ox VAT recoup)
 ```
 
 7. Nando marks Google doc as recouped (dropdown yes)
