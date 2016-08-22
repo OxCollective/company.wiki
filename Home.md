@@ -4,4 +4,4 @@ This wiki is a place to tie together all our important administrative docs and s
 
 Eventually the idea is to also include guidelines on all our products, such as Workshops.
 
-*Do not* post here any usernames/passwords; we have a **1password for Teams** account for that purpose.
+*Do not* post here any usernames/passwords; use an encrypted application such as **1password** for that purpose.
