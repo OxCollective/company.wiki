@@ -11,6 +11,7 @@
 # Projects
 
 - [Naming Contracts & Projects](https://github.com/OxCollective/company/wiki/Contract-and-Project-Naming-Conventions)
+- [Folder Structure](https://github.com/OxCollective/company/wiki/Project-Folder-Structure)
 
 # Services
 
