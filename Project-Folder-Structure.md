@@ -15,23 +15,25 @@
   │   │   │   ├─ Mood-Boards
   │   │   │   └─ Comps
   │   │   │
-  │   │   ├─ UX/User-Flows
-  │   │   ├─ UX/Sitemap
-  │   │   └─ UX/Wireframes
+  │   │   └─ UX
+  │   │       ├─ User-Flows
+  │   │       ├─ Sitemap
+  │   │       └─ Wireframes
   │   │
   │   ├─ Project-Assets
   │   │   ├─ From-Client
   │   │   ├─ Fonts
   │   │   └─ Docs
   │   │
-  │   ├─ Docs/Meeting-Notes
+  │   ├─ Docs
+  │   │   └─ Meeting-Notes
   │   │
   │   └─ Deliverables
   │       ├─ Exported-Assets
   │       ├─ Source-Files
-  │       │ Audio-Design
-  │       │ Visual-Design
-  │       │  └─ Mock-Ups
+  │       │   ├─ Audio-Design
+  │       │   └─ Visual-Design
+  │       │      └─ Mock-Ups
   │       │
   │       ├─ HTML
   │       └─ Assets
@@ -67,3 +69,21 @@
   * `Festival-Tracker-for-iOS`
   * `Ecommerce-Website`
   * `Brand-Manual`
+
+### Project Assets
+
+* Use this for random files pertaining to only this project
+* Save client documents **unmodified** (source) to the folder. Subfolders can be created here as necessary.
+
+### Docs
+
+* Save any markdown/PDF/text files here
+* Most text documents should be on Google Docs
+* Use the Meeting Notes folder for possible markdown files with that information
+
+
+### Deliverables
+
+* This is the folder that goes out to clients and developers
+* Files here should always be the latest version
+* Always include source files, fonts and vector assets (as required)
