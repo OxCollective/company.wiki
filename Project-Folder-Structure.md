@@ -1,5 +1,3 @@
-# Project Folder Structure
-
 ```
 [Client-Name]
   ├─ _Brand-Assets
