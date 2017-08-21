@@ -33,13 +33,18 @@ Convention:
 
 #### Android
 
-| Class | Code |
-| ----- | ---- |
-| ?     | ?    |
+| Class       | Code |
+| ----------- | ---- |
+| Small       | S    |
+| Medium      | M    |
+| Large       | L    |
+| Extra Large | XL   |
+
+*Note: it may be better to just use Android classes on iOS Artboards as well, because "Compact" and "Regular" are not descriptive of screen size (medium iPad vs. big iPad are both RxR, but one is M and the other is L)*
 
 #### tvOS
 
-*There are no size classes.*
+*Note: There are no size classes.*
 
 
 ### Orientation
