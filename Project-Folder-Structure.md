@@ -6,39 +6,39 @@
   │   ├─ Fonts
   │   └─ Misc
   │
-  ├─ [Project-Name]
-  │   ├─ Design
-  │   │   ├─ Audio-Design
-  │   │   ├─ Visual-Design
-  │   │   │   ├─ Mood-Boards
-  │   │   │   └─ Comps
-  │   │   │
-  │   │   └─ UX
-  │   │       ├─ User-Flows
-  │   │       ├─ Sitemap
-  │   │       └─ Wireframes
-  │   │
-  │   ├─ Project-Assets
-  │   │   ├─ From-Client
-  │   │   ├─ Fonts
-  │   │   └─ Docs
-  │   │
-  │   ├─ Docs
-  │   │   └─ Meeting-Notes
-  │   │
-  │   └─ Deliverables
-  │       ├─ Exported-Assets
-  │       ├─ Source-Files
-  │       │   ├─ Audio-Design
-  │       │   └─ Visual-Design
-  │       │      └─ Mock-Ups
-  │       │
-  │       ├─ HTML
-  │       └─ Assets
-  │           └─ Fonts
-  │
-  └─ Presentations
-      └─ YYYY-MM-DD
+  └─ [Project-Name]
+      ├─ Design
+      │   ├─ Audio-Design
+      │   ├─ Visual-Design
+      │   │   ├─ Mood-Boards
+      │   │   └─ Comps
+      │   │
+      │   └─ UX
+      │       ├─ User-Flows
+      │       ├─ Sitemap
+      │       └─ Wireframes
+      │
+      ├─ Project-Assets
+      │   ├─ From-Client
+      │   ├─ Fonts
+      │   └─ Docs
+      │
+      ├─ Docs
+      │   └─ Meeting-Notes
+      │
+      ├─ Deliverables
+      │   ├─ Exported-Assets
+      │   ├─ Source-Files
+      │   │   ├─ Audio-Design
+      │   │   └─ Visual-Design
+      │   │      └─ Mock-Ups
+      │   │
+      │   ├─ HTML
+      │   └─ Assets
+      │       └─ Fonts
+      │
+      └─ Presentations
+          └─ YYYY-MM-DD
 ```
 
 ## How It Works
