@@ -6,18 +6,37 @@ Due to VAT, we should always try to get paid **immediately** once a client pays 
 
 The [Ox Payments Sheet](https://docs.google.com/spreadsheets/d/1PoZ4mQ4QUqhFUCvuOeValZc2yYwLMw2KHqHLXdQPoZY/edit#gid=0) keeps track of our internal payments. Please keep it up-to-date every time you pay yourself so we have a clean record of it.
 
-## Our Billing Workflow
+## Invoicing
+
 1. Track your hours on the Ox Zoho account
-2. Invoice clients (through Ox Zoho), **including VAT & Leistungszeitraum** for Germany-based clients. Make sure you check off the timesheet hours.
-3. Once client pays, invoice Ox:
-  - Charge VAT
-  - Include Leistungszeitraum
-  - [optional] Reference the Ox invoice(s) ID tied to your invoice (same format as below)
-4. Transfer money to your account. On the _Verwendungszweck_, type:
+2. Create a **company invoice** through Ox Zoho
+    - Include **VAT** and **Leistungszeitraum** for Germany-based clients
+    - Check if footer includes the *Leistungszeitraum* and *reverse VAT* disclaimers
+    - Check the "terms" (when is payment due)
+3. Send invoice to client.
 
-    `[name], Invoice [number]`
 
-Example: `Nando, Invoice 0032`
+## Getting Paid
+
+When the client pays, you must submit a **personal invoice* from you to Ox. There are some admin steps required for paying ourselves. Please make sure you do every step when you get paid. See checklist below for details.
+
+1. **Do Ox Admin**
+    - Add _client invoice_ to Dropbox (invoices folder)
+    - Mark _client invoice_ as paid on Zoho
+2. **Create Your Personal Invoice**
+    - Charge VAT (19%)
+    - Include Leistungszeitraum
+    - [optional] Reference the Ox invoice(s) ID tied to your invoice (same format as below)
+3. **Pay Yourself**
+    - Transfer money to your personal account
+        - _Verwendungszweck_: `[name], Invoice [number]`
+        - Example: `Nando, Invoice 0032`
+
+4. **Update The Records**
+    - Add invoice to your personal records
+    - Add invoice to Ox's receipts folder
+    - Add salary expense on Ox Zoho
+    - If a [VAT advance]() is required, fill out [excel sheet](https://docs.google.com/spreadsheets/d/1PoZ4mQ4QUqhFUCvuOeValZc2yYwLMw2KHqHLXdQPoZY/edit#gid=1314563129)
 
 ## Advance Payments
 
