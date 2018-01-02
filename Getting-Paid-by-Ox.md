@@ -33,4 +33,4 @@ When the client pays, you must submit a **personal invoice* from you to Ox. Ther
     - Add invoice to your personal records
     - Add invoice to Ox's receipts folder
     - Add salary expense on Ox Zoho
-    - If a [VAT advance]() is required, fill out [excel sheet](https://docs.google.com/spreadsheets/d/1PoZ4mQ4QUqhFUCvuOeValZc2yYwLMw2KHqHLXdQPoZY/edit#gid=1314563129)
+    - If a [VAT advance](https://github.com/OxCollective/company/wiki/Billing-Advance-Payments) is required, fill out [excel sheet](https://docs.google.com/spreadsheets/d/1PoZ4mQ4QUqhFUCvuOeValZc2yYwLMw2KHqHLXdQPoZY/edit#gid=1314563129)
