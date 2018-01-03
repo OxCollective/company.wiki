@@ -20,6 +20,7 @@ When the client pays, you must submit a **personal invoice* from you to Ox. Ther
 1. **Do Ox Admin**
     - Mark _client invoice_ as paid on Zoho
     - Add _client invoice_ to Dropbox (invoices folder)
+    - _Please check if the previous month's banking statements (CSV and PDF) have been included in their appropriate folder_
 2. **Create Your Personal Invoice**
     - Charge VAT (19%)
     - Include Leistungszeitraum
