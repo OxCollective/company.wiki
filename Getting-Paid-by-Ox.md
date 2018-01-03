@@ -16,7 +16,7 @@ When the client pays, you must submit a **personal invoice* from you to Ox. Ther
 
 1. **Do Ox Admin**
     - Mark _client invoice_ as paid on Zoho
-    - Add _client invoice_ to Dropbox (invoices folder)
+    - Add _client invoice_ to Ox's **accounting Dropbox** (_invoices_ folder)
     - _Please check if the previous month's banking statements (CSV and PDF) have been included in their appropriate folder_
 2. **Create Your Personal Invoice**
     - Check [Zoho Reports](https://invoice.zoho.com/app#/reports/timesheet?filter_by=PreviousMonth) for your exact hours
@@ -29,6 +29,6 @@ When the client pays, you must submit a **personal invoice* from you to Ox. Ther
 
 4. **Update The Records**
     - Add _personal invoice_ to your personal records
-    - Add _personal invoice_ to Ox's receipts folder
+    - Add _personal invoice_ to Ox's *accountings Dropbox* (_receipts_ folder)
     - Add salary expense on Ox Zoho
     - If a [VAT advance](https://github.com/OxCollective/company/wiki/Billing-Advance-Payments) is required, fill out [excel sheet](https://docs.google.com/spreadsheets/d/1PoZ4mQ4QUqhFUCvuOeValZc2yYwLMw2KHqHLXdQPoZY/edit#gid=1314563129)
