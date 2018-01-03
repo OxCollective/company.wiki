@@ -27,8 +27,8 @@ When the client pays, you must submit a **personal invoice* from you to Ox. Ther
         - _Verwendungszweck_: `[name], Invoice [number]`
         - Example: `Nando, Invoice 0032`
 
-4. **Update The Records**
+4. **Update Personal & Ox Records**
+    - Add _personal invoice_ to Ox's **accounting Dropbox** (_receipts_ folder)
+    - Add salary expense on Ox Zoho (attaching your _personal invoice_)
     - Add _personal invoice_ to your personal records
-    - Add _personal invoice_ to Ox's **accountings Dropbox** (_receipts_ folder)
-    - Add salary expense on Ox Zoho
     - If a [VAT advance](https://github.com/OxCollective/company/wiki/Billing-Advance-Payments) is required, fill out [excel sheet](https://docs.google.com/spreadsheets/d/1PoZ4mQ4QUqhFUCvuOeValZc2yYwLMw2KHqHLXdQPoZY/edit#gid=1314563129)
