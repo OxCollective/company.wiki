@@ -7,6 +7,7 @@ Our time tracking lives in [Zoho Invoice](http://www.zoho.com/invoice). Please u
 ### Germany
 - *Leistungzeitraum* [time frame of the work] should be somewhere in the invoice
 - *Steuernummer* and/or *VAT (MwSt.-Nr.)* must be featured in the invoice
+- Invoice **must** charge *VAT* (19%) on top of total value
 
 ### Non-Germany
 - VAT reverse-charge disclaimer *must* be included:
