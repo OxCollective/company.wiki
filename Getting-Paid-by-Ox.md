@@ -18,8 +18,8 @@ The [Ox Payments Sheet](https://docs.google.com/spreadsheets/d/1PoZ4mQ4QUqhFUCvu
 When the client pays, you must submit a **personal invoice* from you to Ox. There are some admin steps required for paying ourselves. Please make sure you do every step when you get paid. See checklist below for details.
 
 1. **Do Ox Admin**
-    - Add _client invoice_ to Dropbox (invoices folder)
     - Mark _client invoice_ as paid on Zoho
+    - Add _client invoice_ to Dropbox (invoices folder)
 2. **Create Your Personal Invoice**
     - Charge VAT (19%)
     - Include Leistungszeitraum
