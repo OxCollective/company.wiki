@@ -19,6 +19,7 @@ When the client pays, you must submit a **personal invoice* from you to Ox. Ther
     - Add _client invoice_ to Dropbox (invoices folder)
     - _Please check if the previous month's banking statements (CSV and PDF) have been included in their appropriate folder_
 2. **Create Your Personal Invoice**
+    - Check [Zoho Reports](https://invoice.zoho.com/app#/reports/timesheet?filter_by=PreviousMonth) for your exact hours
     - Charge VAT (19%)
     - Include Leistungszeitraum
     - [optional] Reference the Ox invoice(s) ID tied to your invoice (same format as below)
