@@ -21,8 +21,7 @@ When the client pays, you must submit a **personal invoice* from you to Ox. Ther
 2. **Create Your Personal Invoice**
     - Check [Zoho Reports](https://invoice.zoho.com/app#/reports/timesheet?filter_by=PreviousMonth) for your exact hours
     - Charge VAT (19%)
-    - Include Leistungszeitraum
-    - [optional] Reference the Ox invoice(s) ID tied to your invoice (same format as below)
+    - Include Leistungszeitraum & Ox Contract Code
 3. **Pay Yourself**
     - Transfer money to your personal account
         - _Verwendungszweck_: `[name], Invoice [number]`
