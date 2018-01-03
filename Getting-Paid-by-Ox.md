@@ -1,19 +1,19 @@
-## Pay Yourself ASAP
+# Pay Yourself ASAP
 
 Due to VAT, we should always try to get paid **immediately** once a client pays us. If Ox gets paid in one month and we get paid the next one, we'll have a gap and have to fund the VAT ourselves, which can be a burden when we have high payments.
 
-## Payment tracker
+# Payment tracker
 
 The [Ox Payments Sheet](https://docs.google.com/spreadsheets/d/1PoZ4mQ4QUqhFUCvuOeValZc2yYwLMw2KHqHLXdQPoZY/edit#gid=0) keeps track of our internal payments. Please keep it up-to-date every time you pay yourself so we have a clean record of it.
 
-## Invoicing
+# Invoicing
 
 1. Track your hours on the Ox Zoho account
 2. Create a **company invoice** through Ox Zoho ([see details](https://github.com/OxCollective/company/wiki/Client-Billing))
 3. Send invoice to client.
 
 
-## Getting Paid
+# Getting Paid
 
 When the client pays, you must submit a **personal invoice* from you to Ox. There are some admin steps required for paying ourselves. Please make sure you do every step when you get paid. See checklist below for details.
 
