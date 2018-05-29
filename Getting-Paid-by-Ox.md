@@ -22,8 +22,8 @@ When the client pays, there are some admin steps required for paying ourselves. 
 2. **Pay Yourself**
     - Check [Zoho Reports](https://invoice.zoho.com/app#/reports/timesheet?filter_by=PreviousMonth) for your exact hours
     - Transfer correct payment (no VAT!) to your personal account
-        - _Verwendungszweck_: `[name], [Project ID]`
-        - Example: `Nando, BPHIL-4MON-201709X`
+        - _Verwendungszweck_: `Payment for [name], [month], [Project ID]`
+        - Example: `Payment for Nando, 02/2018, BPHIL-4MON-201709X`
         - _Project ID's are [available on Zoho](https://invoice.zoho.com/app#/timesheet/projects?filter_by=Status.Active&per_page=50&sort_column=created_time&sort_order=D)_
 
 3. **Update Personal & Ox Records**
