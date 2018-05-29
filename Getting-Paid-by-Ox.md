@@ -28,4 +28,9 @@ When the client pays, there are some admin steps required for paying ourselves. 
 
 3. **Update Personal & Ox Records**
     - [Add salary expense on Zoho](https://invoice.zoho.com/app#/expenses?filter_by=Status.All&per_page=50&sort_column=created_time&sort_order=D)
-    - And **that's it!** Pop the champagne.
+        - No tax!
+        - **Category Name:** Salaries and Employee Wages
+        - **Reference#:** use the same pattern as for the _Verwendungszweck_
+        - Select appropriate **Customer & Project**, non-billable
+
+And **that's it!** Pop the champagne.
