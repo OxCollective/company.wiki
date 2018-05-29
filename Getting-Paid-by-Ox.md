@@ -1,6 +1,6 @@
 # Pay Yourself ASAP
 
-Due to VAT, we should always try to get paid **immediately** once a client pays us. If Ox gets paid in one month and we get paid the next one, we'll have a gap and have to fund the VAT ourselves, which can be a burden when we have high payments.
+Please try to pay yourself immediately, or at worst by the end of the month, to keep our accounts streamlined.
 
 
 # Invoicing A Client
@@ -12,7 +12,7 @@ Due to VAT, we should always try to get paid **immediately** once a client pays 
 
 # Getting Paid (Step-By-Step)
 
-When the client pays, there are some admin steps required for paying ourselves. Please make sure you do every step on the checklist below when you get paid:
+When the client pays, there are some admin steps required for paying ourselves. Please make sure you do every step on the checklist below when paying yourself:
 
 1. **Do Ox Admin**
     - Mark _client invoice_ as paid on Zoho
@@ -24,7 +24,8 @@ When the client pays, there are some admin steps required for paying ourselves. 
     - Transfer correct payment (no VAT!) to your personal account
         - _Verwendungszweck_: `[name], [Project ID]`
         - Example: `Nando, BPHIL-4MON-201709X`
-    - Project ID's are [available on Zoho](https://invoice.zoho.com/app#/timesheet/projects?filter_by=Status.Active&per_page=50&sort_column=created_time&sort_order=D)
+        - _Project ID's are [available on Zoho](https://invoice.zoho.com/app#/timesheet/projects?filter_by=Status.Active&per_page=50&sort_column=created_time&sort_order=D)_
 
 3. **Update Personal & Ox Records**
     - [Add salary expense on Zoho](https://invoice.zoho.com/app#/expenses?filter_by=Status.All&per_page=50&sort_column=created_time&sort_order=D)
+    - And **that's it!** Pop the champagne.
