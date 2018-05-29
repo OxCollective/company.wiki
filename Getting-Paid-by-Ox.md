@@ -12,23 +12,19 @@ Due to VAT, we should always try to get paid **immediately** once a client pays 
 
 # Getting Paid (Step-By-Step)
 
-When the client pays, you must submit a **personal invoice* from you to Ox. There are some admin steps required for paying ourselves. Please make sure you do every step when you get paid. See checklist below for details.
+When the client pays, there are some admin steps required for paying ourselves. Please make sure you do every step on the checklist below when you get paid:
 
 1. **Do Ox Admin**
     - Mark _client invoice_ as paid on Zoho
     - Add _client invoice_ to Ox's **accounting Dropbox** (_invoices_ folder)
     - _Please check if the previous month's banking statements (CSV and PDF) have been included in their appropriate folder_
-2. **Create Your Personal Invoice**
-    - Check [Zoho Reports](https://invoice.zoho.com/app#/reports/timesheet?filter_by=PreviousMonth) for your exact hours
-    - Charge VAT (19%)
-    - Include Leistungszeitraum & Ox Contract Code
-3. **Pay Yourself**
-    - Transfer money to your personal account
-        - _Verwendungszweck_: `[name], Invoice [number]`
-        - Example: `Nando, Invoice 0032`
 
-4. **Update Personal & Ox Records**
-    - Add _personal invoice_ to Ox's **accounting Dropbox** (_receipts_ folder)
-    - Add salary expense on Ox Zoho (attaching your _personal invoice_)
-    - Add _personal invoice_ to your personal records
-    - If a [VAT advance](https://github.com/OxCollective/company/wiki/Billing-Advance-Payments) is required, fill out [excel sheet](https://docs.google.com/spreadsheets/d/1PoZ4mQ4QUqhFUCvuOeValZc2yYwLMw2KHqHLXdQPoZY/edit#gid=1314563129)
+2. **Pay Yourself**
+    - Check [Zoho Reports](https://invoice.zoho.com/app#/reports/timesheet?filter_by=PreviousMonth) for your exact hours
+    - Transfer correct payment (no VAT!) to your personal account
+        - _Verwendungszweck_: `[name], [Project ID]`
+        - Example: `Nando, BPHIL-4MON-201709X`
+    - Project ID's are [available on Zoho](https://invoice.zoho.com/app#/timesheet/projects?filter_by=Status.Active&per_page=50&sort_column=created_time&sort_order=D)
+
+3. **Update Personal & Ox Records**
+    - [Add salary expense on Zoho](https://invoice.zoho.com/app#/expenses?filter_by=Status.All&per_page=50&sort_column=created_time&sort_order=D)
