@@ -1,3 +1,10 @@
+---
+# Attention
+
+Since we decided to stop invoicing Ox personally, this procedure is no longer necessary.
+
+---
+
 1. [Advance Payments]()
     1. [Foreign Currency Advances]()
 2. [Foreign Currency Payments]()
