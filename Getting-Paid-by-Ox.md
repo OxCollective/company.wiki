@@ -27,6 +27,7 @@ When the client pays, there are some admin steps required for paying ourselves. 
         - _Project ID's are [available on Zoho](https://invoice.zoho.com/app#/timesheet/projects?filter_by=Status.Active&per_page=50&sort_column=created_time&sort_order=D)_
 
 3. **Update Personal & Ox Records**
+    - On Zoho, mark paid hours as "billed"
     - [Add salary expense on Zoho](https://invoice.zoho.com/app#/expenses?filter_by=Status.All&per_page=50&sort_column=created_time&sort_order=D)
         - No tax!
         - **Category Name:** Salaries and Employee Wages
