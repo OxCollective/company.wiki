@@ -18,6 +18,6 @@
 	Partner, Product Design
 	
 	Ox Collective GbR
-	△ oxcollective.com
-	▷ nando@oxcollective.com
-	▽ Oranienstraße 6 / 10997 Berlin
+	oxcollective.com
+	nando@oxcollective.com
+	Oranienstraße 6 / 10997 Berlin
