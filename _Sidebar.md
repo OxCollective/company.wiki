@@ -29,3 +29,9 @@
 - [Getting Paid by Ox](https://github.com/OxCollective/company/wiki/Getting-Paid-by-Ox)
 - [Fixed Costs](https://github.com/OxCollective/company/wiki/Fixed-Costs)
 - [Taxes](https://github.com/OxCollective/company/wiki/Taxes)
+
+# Process
+
+- UX Research
+- Visual Design
+- Workshops
