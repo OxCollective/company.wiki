@@ -1,1 +1,1 @@
-©2016 Ox Collective, GbR. All Rights Reserved. [Impressum](http://oxcollective.com/impressum)
+2016-2018 © Ox Collective, GbR. All Rights Reserved. [Impressum](http://oxcollective.com/impressum)
