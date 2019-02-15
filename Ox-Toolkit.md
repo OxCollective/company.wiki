@@ -23,7 +23,11 @@ As a rule, we prefer "on-demand" plugins vs. "active" ones. Some plugins are con
   * Allows renaming multiple layers/artboards at once
   * Sequential renaming (layer-01, layer-02, etc)
   * Find & Replace renaming
-* **Sketch** 
+* **Symbol Instance Locator**
+  * Locate all instances of a symbol
+  * Powerful plugin, helps to clean duplicates
+* **Symbol Swapper**
+  * Swap the selected symbols and/or symbol instances to another master
 * **Marvel**
 * **Zeplin**
 
@@ -40,8 +44,30 @@ As a rule, we prefer "on-demand" plugins vs. "active" ones. Some plugins are con
 * **Pixel Perfecter**
   * Corrects layers with decimals on their sizes/position
   * Auto selects all "imperfect" layers
+* **Split Shape**
+  * Break a shape into columns and rows
+  * Great for visible grids
 * **Skew**
   * Skews any element, including images and symbols
 * **LayerRenamer**
   * Rename layers using RegEx
   * Nifty "select layers" function (using RegEx as well)
+* **Move To Library**
+  * Moves symbols to library maintaining links
+* **Unused Style Remover**
+  * Does what it says in the tin
+  * Pretty configurable
+* **NovemberFive Symbol Spacer**
+  * Keeps symbols named @spacing-* their original size
+  * No longer maintained and toggle visibility is broken :(
+* **SketchMeasure**
+  * Manually adds coordinates and measurements for handoff
+  * Doesn't work well with symbols, so not very useful
+* **Swatches**
+  * Generate swatches using two colors
+* **Sketch Preview**
+  * Preview on any device using Skala
+* **Symbol Organizer**
+  * Neatly organizes symbol page
+  * Highly configurable
+  * Too automated for design systems
