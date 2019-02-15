@@ -63,6 +63,9 @@ As a rule, we prefer "on-demand" plugins vs. "active" ones. Some plugins are con
 * **SketchMeasure**
   * Manually adds coordinates and measurements for handoff
   * Doesn't work well with symbols, so not very useful
+* **Sketch Notebook**
+  * Add notes to any layer/artboard
+  * Could be useful for handoff
 * **Swatches**
   * Generate swatches using two colors
 * **Sketch Preview**
@@ -71,3 +74,5 @@ As a rule, we prefer "on-demand" plugins vs. "active" ones. Some plugins are con
   * Neatly organizes symbol page
   * Highly configurable
   * Too automated for design systems
+* **Merge Duplicate Symbols**
+  * Automates this annoying task
